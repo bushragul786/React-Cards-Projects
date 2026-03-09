@@ -1,0 +1,22 @@
+
+body{
+    display: flex;
+    justify-content: center;
+}
+
+.card-img-top{
+    width: 300px;
+}
+.card{
+    transition: 0.3s ease,box-shadow 0.3s ease;
+}
+
+.card :hover{
+    transform: scale(1.05);
+    box-shadow: 0px 5px 20px black;
+    cursor: pointer;
+}
+
+.card-text :hover{
+    color: blue;
+}
